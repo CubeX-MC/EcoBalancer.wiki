@@ -37,6 +37,6 @@ For information on configuring EcoBalancer to suit your server's needs, please s
 
 ## Support and Contribution
 
-If you encounter any issues while using EcoBalancer or have suggestions for improvements, please open an issue on the [GitHub repository](link-to-your-repository).
+If you encounter any issues while using EcoBalancer or have suggestions for improvements, please open an issue on the [GitHub repository](https://github.com/angushushu/EcoBalancer/issues).
 
 We welcome contributions from the community! If you'd like to contribute to the development of EcoBalancer, please see our [Contribution Guidelines](link-to-contribution-guidelines) for more information.
